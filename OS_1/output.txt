@@ -1,0 +1,61 @@
+Enter number of proceses
+Enter quanta:
+Enter Arrival and Burst time of 1 process:
+Enter Arrival and Burst time of 2 process:
+Enter Arrival and Burst time of 3 process:
+Enter Arrival and Burst time of 4 process:
+Enter Arrival and Burst time of 5 process:
+Process 1 arrived at time 1
+Process 2 arrived at time 1
+0 2 
+Process 3 arrived at time 2
+0 3 
+Process 4 arrived at time 3
+0 4 
+Process 5 arrived at time 4
+1 5 
+1 5 
+1 5 
+2 5 
+2 5 
+2 5 
+Process 3 completed at time 10
+3 5 
+3 5 
+3 5 
+4 5 
+4 5 
+4 5 
+0 5 
+0 5 
+Process 1 completed at time 18
+1 5 
+1 5 
+1 5 
+3 5 
+3 5 
+3 5 
+Process 4 completed at time 24
+4 5 
+Process 5 completed at time 25
+1 5 
+1 5 
+1 5 
+1 5 
+1 5 
+1 5 
+1 5 
+1 5 
+1 5 
+Process 2 completed at time 34
+
+
+P_No.  A_Time  B_Time  C_Time  W_Time T_time 
+1 		1 		5 		18 		13 		17 
+2 		1 		15 		34 		19 		33 
+3 		2 		3 		10 		7 		8 
+4 		3 		6 		24 		18 		21 
+5 		4 		4 		25 		21 		21 
+
+ Average waiting time : 15.60
+ Average turnaround time : 20.00

@@ -1,0 +1,1 @@
+{"name":"Local: permutation_swap","url":"d:\\cp_programs\\.vscode\\permutation_swap.cpp","tests":[{"id":1622364578503,"input":"1\n3\n1 2 3\n2 3 1\n3\n1\n2 2 3\n3 1","output":"3"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\cp_programs\\.vscode\\permutation_swap.cpp","group":"local","local":true}

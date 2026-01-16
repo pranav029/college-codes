@@ -1,0 +1,1 @@
+node(int data,node* prev):data(data),nxt(nullptr),prev(prev){};
